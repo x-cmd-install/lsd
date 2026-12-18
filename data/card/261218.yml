@@ -1,0 +1,131 @@
+about:
+  description: "The next gen ls command"
+  license: Apache-2.0
+  homepage: 
+  head: c088197
+  archived: false
+  latestVersion: "v1.2.0"
+  latestRelease: "v1.2.0"
+  latestPrerelease: "0.20.0"
+  collectedAt: 2026-12-18T06:26:42Z
+timeline:
+  created: 2018-11-24
+  lastCommit: 2026-12-17
+  lastVersion: 2025-10-12
+  lastRelease: 2025-10-12
+  lastPrerelease: 2021-03-07
+popularity:
+  star: 16404
+  watcher: 69
+  fork: 565
+  release: 31
+  contributor: 194
+  pullRequest: 564
+  issue: 650
+language:
+  Rust: 503775
+  Shell: 4242
+totalBytes: 508017
+recent:
+  last30d:
+    since: 2026-11-18
+    release: 0
+    mergedPR: 8
+    openPR: 2
+    closedIssue: 0
+    openIssue: 1
+    commit: 21
+  last60d:
+    since: 2026-10-19
+    release: 0
+    mergedPR: 10
+    openPR: 4
+    closedIssue: 0
+    openIssue: 1
+    commit: 21
+  last90d:
+    since: 2026-09-19
+    release: 0
+    mergedPR: 11
+    openPR: 7
+    closedIssue: 0
+    openIssue: 2
+    commit: 21
+  last180d:
+    since: 2026-06-21
+    release: 0
+    mergedPR: 20
+    openPR: 14
+    closedIssue: 1
+    openIssue: 4
+    commit: 24
+  last360d:
+    since: 2025-12-23
+    release: 0
+    mergedPR: 30
+    openPR: 24
+    closedIssue: 5
+    openIssue: 10
+    commit: 34
+  last720d:
+    since: 2024-12-28
+    release: 1
+    mergedPR: 55
+    openPR: 27
+    closedIssue: 17
+    openIssue: 27
+    commit: 58
+total:
+  release: 31
+  mergedPR: 450
+  openPR: 40
+  closedIssue: 504
+  openIssue: 146
+  commit: 1140
+---
+path: /home/runner/.x-repo/github.com/lsd-rs/lsd
+collectedAt: 2026-12-18T06:26:43Z
+loc:
+  Rust:
+    code: 12865
+    comments: 331
+    blanks: 1790
+    files: 56
+  Yaml:
+    code: 705
+    comments: 98
+    blanks: 23
+    files: 3
+  Bash:
+    code: 108
+    comments: 18
+    blanks: 30
+    files: 3
+  Toml:
+    code: 70
+    comments: 8
+    blanks: 10
+    files: 2
+  RPMSpecfile:
+    code: 23
+    comments: 1
+    blanks: 8
+    files: 1
+  Svg:
+    code: 15
+    comments: 0
+    blanks: 0
+    files: 15
+  Markdown:
+    code: 0
+    comments: 349
+    blanks: 133
+    files: 3
+total:
+  code: 13810
+  comments: 1305
+  blanks: 2072
+  files: 83
+---
+
+---
