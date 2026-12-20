@@ -14,11 +14,11 @@ x install lsd
 
 ## Code insight
 
-Total: **13,824** lines of code across **65** files in the top 5 languages.
+Total: **13,894** lines of code across **65** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 12,903 | 332 | 1,794 | 56 |
+| Rust | 12,973 | 333 | 1,803 | 56 |
 | Yaml | 705 | 99 | 23 | 3 |
 | Bash | 108 | 18 | 30 | 3 |
 | Toml | 70 | 8 | 10 | 2 |
@@ -32,27 +32,27 @@ Total: **13,824** lines of code across **65** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.2.0` (2025-10-12)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 - **Assets in release**: 25
 
 ## Popularity
 
-- **Stars**: 16,403 · **Forks**: 567 · **Open issues**: 650 · **Contributors**: 195
+- **Stars**: 16,406 · **Forks**: 568 · **Open issues**: 650 · **Contributors**: 196
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 452 · **Open PRs**: 39 · **Closed issues**: 504 · **Open issues**: 146 · **Commits**: 1142
+- **Releases**: 31 · **Merged PRs**: 453 · **Open PRs**: 40 · **Closed issues**: 504 · **Open issues**: 146 · **Commits**: 1143
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 9 | 3 | 0 | 1 | 23 |
-| last60d | 2026-10-20 | 0 | 11 | 5 | 0 | 1 | 23 |
-| 90d | 2026-09-20 | 0 | 11 | 8 | 0 | 2 | 23 |
-| last180d | 2026-06-22 | 0 | 21 | 14 | 1 | 4 | 26 |
-| 360d | 2025-12-24 | 0 | 32 | 23 | 5 | 9 | 36 |
-| last720d | 2024-12-29 | 1 | 57 | 26 | 17 | 27 | 60 |
+| 30d | 2026-11-20 | 0 | 9 | 5 | 0 | 1 | 24 |
+| last60d | 2026-10-21 | 0 | 11 | 7 | 0 | 1 | 24 |
+| 90d | 2026-09-21 | 0 | 11 | 10 | 0 | 2 | 24 |
+| last180d | 2026-06-23 | 0 | 21 | 16 | 1 | 4 | 27 |
+| 360d | 2025-12-25 | 0 | 33 | 24 | 5 | 9 | 37 |
+| last720d | 2024-12-30 | 1 | 58 | 27 | 17 | 27 | 61 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for lsd lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:23:13Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:05:58Z._
