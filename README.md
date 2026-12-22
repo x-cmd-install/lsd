@@ -14,14 +14,14 @@ x install lsd
 
 ## Code insight
 
-Total: **13,894** lines of code across **65** files in the top 5 languages.
+Total: **14,194** lines of code across **65** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 12,973 | 333 | 1,803 | 56 |
+| Rust | 13,272 | 337 | 1,823 | 56 |
 | Yaml | 705 | 99 | 23 | 3 |
 | Bash | 108 | 18 | 30 | 3 |
-| Toml | 70 | 8 | 10 | 2 |
+| Toml | 71 | 8 | 10 | 2 |
 | RPMSpecfile | 23 | 1 | 8 | 1 |
 
 ## Source
@@ -32,27 +32,27 @@ Total: **13,894** lines of code across **65** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.2.0` (2025-10-12)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-21
 - **Assets in release**: 25
 
 ## Popularity
 
-- **Stars**: 16,407 · **Forks**: 570 · **Open issues**: 650 · **Contributors**: 196
+- **Stars**: 16,413 · **Forks**: 572 · **Open issues**: 650 · **Contributors**: 198
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 453 · **Open PRs**: 41 · **Closed issues**: 504 · **Open issues**: 146 · **Commits**: 1143
+- **Releases**: 31 · **Merged PRs**: 456 · **Open PRs**: 40 · **Closed issues**: 506 · **Open issues**: 144 · **Commits**: 1146
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 9 | 6 | 0 | 1 | 24 |
-| last60d | 2026-10-22 | 0 | 11 | 8 | 0 | 1 | 24 |
-| 90d | 2026-09-22 | 0 | 11 | 11 | 0 | 2 | 24 |
-| last180d | 2026-06-24 | 0 | 20 | 17 | 1 | 4 | 27 |
-| 360d | 2025-12-26 | 0 | 33 | 25 | 5 | 9 | 37 |
-| last720d | 2024-12-31 | 1 | 58 | 28 | 16 | 27 | 61 |
+| 30d | 2026-11-22 | 0 | 10 | 7 | 0 | 1 | 27 |
+| last60d | 2026-10-23 | 0 | 13 | 7 | 0 | 1 | 27 |
+| 90d | 2026-09-23 | 0 | 14 | 10 | 0 | 2 | 27 |
+| last180d | 2026-06-25 | 0 | 23 | 16 | 1 | 4 | 30 |
+| 360d | 2025-12-27 | 0 | 36 | 24 | 5 | 9 | 40 |
+| last720d | 2025-01-01 | 1 | 61 | 27 | 17 | 26 | 64 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for lsd lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:47:15Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:15:07Z._
