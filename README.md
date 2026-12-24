@@ -37,22 +37,22 @@ Total: **14,194** lines of code across **65** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 16,412 · **Forks**: 572 · **Open issues**: 650 · **Contributors**: 198
+- **Stars**: 16,412 · **Forks**: 563 · **Open issues**: 650 · **Contributors**: 198
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 456 · **Open PRs**: 41 · **Closed issues**: 506 · **Open issues**: 144 · **Commits**: 1146
+- **Releases**: 31 · **Merged PRs**: 456 · **Open PRs**: 42 · **Closed issues**: 506 · **Open issues**: 144 · **Commits**: 1146
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 10 | 8 | 0 | 1 | 27 |
-| last60d | 2026-10-24 | 0 | 13 | 8 | 0 | 1 | 27 |
-| 90d | 2026-09-24 | 0 | 14 | 11 | 0 | 2 | 27 |
-| last180d | 2026-06-26 | 0 | 23 | 17 | 1 | 4 | 30 |
-| 360d | 2025-12-28 | 0 | 36 | 25 | 5 | 9 | 40 |
-| last720d | 2025-01-02 | 1 | 61 | 28 | 17 | 26 | 64 |
+| 30d | 2026-11-24 | 0 | 10 | 9 | 0 | 1 | 27 |
+| last60d | 2026-10-25 | 0 | 13 | 9 | 0 | 1 | 27 |
+| 90d | 2026-09-25 | 0 | 14 | 12 | 0 | 2 | 27 |
+| last180d | 2026-06-27 | 0 | 23 | 18 | 1 | 4 | 30 |
+| 360d | 2025-12-29 | 0 | 36 | 26 | 5 | 9 | 40 |
+| last720d | 2025-01-03 | 1 | 59 | 29 | 17 | 26 | 64 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for lsd lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:12:45Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:20:39Z._
