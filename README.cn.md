@@ -37,22 +37,22 @@ x install lsd
 
 ## 流行度
 
-- **Star**: 16,412 · **Fork**: 563 · **开放 issue**: 650 · **贡献者**: 198
+- **Star**: 16,416 · **Fork**: 564 · **开放 issue**: 650 · **贡献者**: 198
 
 ## 累计统计
 
-- **发布数**: 31 · **已合并 PR**: 456 · **开放 PR**: 42 · **已关闭 issue**: 506 · **开放 issue**: 144 · **提交数**: 1146
+- **发布数**: 31 · **已合并 PR**: 456 · **开放 PR**: 43 · **已关闭 issue**: 506 · **开放 issue**: 144 · **提交数**: 1146
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 10 | 9 | 0 | 1 | 27 |
-| last60d | 2026-10-25 | 0 | 13 | 9 | 0 | 1 | 27 |
-| 90d | 2026-09-25 | 0 | 14 | 12 | 0 | 2 | 27 |
-| last180d | 2026-06-27 | 0 | 23 | 18 | 1 | 4 | 30 |
-| 360d | 2025-12-29 | 0 | 36 | 26 | 5 | 9 | 40 |
-| last720d | 2025-01-03 | 1 | 59 | 29 | 17 | 26 | 64 |
+| 30d | 2026-11-25 | 0 | 10 | 10 | 0 | 1 | 27 |
+| last60d | 2026-10-26 | 0 | 12 | 10 | 0 | 1 | 27 |
+| 90d | 2026-09-26 | 0 | 14 | 13 | 0 | 2 | 27 |
+| last180d | 2026-06-28 | 0 | 23 | 19 | 1 | 4 | 30 |
+| 360d | 2025-12-30 | 0 | 36 | 27 | 5 | 9 | 40 |
+| last720d | 2025-01-04 | 1 | 59 | 30 | 17 | 26 | 64 |
 
 ## Release 资产
 
@@ -84,6 +84,25 @@ x install lsd
 | [lsd_1.2.0_i686.deb](https://github.com/lsd-rs/lsd/releases/download/v1.2.0/lsd_1.2.0_i686.deb) | 1.3 MiB | `other` |
 | [lsd_1.2.0_i686_xz.deb](https://github.com/lsd-rs/lsd/releases/download/v1.2.0/lsd_1.2.0_i686_xz.deb) | 1.2 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/lsd) 上共有 **112** 个发行版报告此项目。**66** 个 ✅ 已是最新上游版本，**39** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.2.0` | ✅ latest |
+| Debian 14 | `1.2.0` | ✅ latest |
+| Debian 13 | `1.1.5` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.2.0` | ✅ latest |
+| Ubuntu 24.04 LTS | `1.0.0` | ⚠️ outdated |
+| Arch | `1.2.0` | ✅ latest |
+| Homebrew | `1.2.0` | ✅ latest |
+| Fedora rawhide | `1.2.0` | ✅ latest |
+| Nix unstable | `1.2.0` | ✅ latest |
+| Void | `1.2.0` | ✅ latest |
+| Alpine edge | `1.2.0` | ✅ latest |
+| openSUSE Tumbleweed | `1.2.0` | ✅ latest |
+
 ## 改进这些数据
 
 lsd 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `lsd` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -93,4 +112,4 @@ lsd 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T07:20:40Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T07:29:26Z._
