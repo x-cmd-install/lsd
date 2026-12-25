@@ -1,136 +1,3 @@
-- repo: homebrew
-  srcname: lsd
-  visiblename: lsd
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Clone of ls with colorful output, file type icons, and more
-- repo: kali_rolling
-  subrepo: main
-  srcname: rust-lsd
-  binnames:
-    - lsd
-  visiblename: rust-lsd
-  version: 1.2.0
-  origversion: 1.2.0-6
-  status: newest
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - alexander.kjall@gmail.com
-    - heinrich5991@gmail.com
-    - jameshendry05@gmail.com
-  categories:
-    - misc
-- repo: liguros_stable
-  srcname: sys-apps/lsd
-  visiblename: sys-apps/lsd
-  version: 1.1.3
-  origversion: 1.1.3-r1
-  status: outdated
-  summary: An ls command with a lot of pretty colors and some other stuff.
-  maintainers:
-    - mgorny@gentoo.org
-  licenses:
-    - Apache-2.0
-    - MIT
-    - MPL-2.0
-    - Unicode-DFS-2016
-  categories:
-    - sys-apps
-- repo: liguros_stable
-  srcname: sys-apps/lsd
-  visiblename: sys-apps/lsd
-  version: 1.1.3
-  origversion: 1.1.3-r2
-  status: outdated
-  summary: An ls command with a lot of pretty colors and some other stuff.
-  maintainers:
-    - mgorny@gentoo.org
-  licenses:
-    - Apache-2.0
-    - MIT
-    - MPL-2.0
-    - Unicode-3.0
-  categories:
-    - sys-apps
-- repo: liguros_develop
-  srcname: sys-apps/lsd
-  visiblename: sys-apps/lsd
-  version: 1.2.0
-  origversion: null
-  status: newest
-  summary: An ls command with a lot of pretty colors and some other stuff
-  maintainers:
-    - mgorny@gentoo.org
-  licenses:
-    - Apache-2.0
-    - MIT
-    - MPL-2.0
-    - Unicode-3.0
-    - Unicode-DFS-2016
-  categories:
-    - sys-apps
-- repo: raspbian_stable
-  subrepo: main
-  srcname: rust-lsd
-  binnames:
-    - lsd
-  visiblename: rust-lsd
-  version: 1.1.5
-  origversion: 1.1.5-5
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - alexander.kjall@gmail.com
-    - heinrich5991@gmail.com
-    - jameshendry05@gmail.com
-  categories:
-    - utils
-- repo: raspbian_testing
-  subrepo: main
-  srcname: rust-lsd
-  binnames:
-    - lsd
-  visiblename: rust-lsd
-  version: 1.2.0
-  origversion: 1.2.0-6
-  status: newest
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - alexander.kjall@gmail.com
-    - heinrich5991@gmail.com
-    - jameshendry05@gmail.com
-  categories:
-    - misc
-- repo: homebrew
-  srcname: lsd
-  visiblename: lsd
-  version: 1.2.0
-  origversion: null
-  status: newest
-  summary: Clone of ls with colorful output, file type icons, and more
-- repo: chimera
-  subrepo: user
-  srcname: lsd
-  binname: lsd-fishcomp
-  visiblename: lsd-fishcomp
-  version: 1.2.0
-  origversion: 1.2.0-r0
-  status: newest
-  summary: Alternative to ls command (fish completions)
-  licenses:
-    - Apache-2.0
-- repo: chimera
-  subrepo: user
-  srcname: lsd
-  binname: lsd
-  visiblename: lsd
-  version: 1.2.0
-  origversion: 1.2.0-r0
-  status: newest
-  summary: Alternative to ls command
-  licenses:
-    - Apache-2.0
 - repo: aerynos
   srcname: lsd
   visiblename: lsd
@@ -244,6 +111,22 @@
     - saijin-naib_package-maintenance@outlook.com
   licenses:
     - Apache-2.0
+- repo: raspbian_stable
+  subrepo: main
+  srcname: rust-lsd
+  binnames:
+    - lsd
+  visiblename: rust-lsd
+  version: 1.1.5
+  origversion: 1.1.5-5
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - alexander.kjall@gmail.com
+    - heinrich5991@gmail.com
+    - jameshendry05@gmail.com
+  categories:
+    - utils
 - repo: alpine_3_24
   subrepo: community
   srcname: lsd
@@ -307,17 +190,6 @@
   summary: Next-Gen ls command
   maintainers:
     - saijin-naib_package-maintenance@outlook.com
-  licenses:
-    - Apache-2.0
-- repo: chimera
-  subrepo: user
-  srcname: lsd
-  binname: lsd-bashcomp
-  visiblename: lsd-bashcomp
-  version: 1.2.0
-  origversion: 1.2.0-r0
-  status: newest
-  summary: Alternative to ls command (bash completions)
   licenses:
     - Apache-2.0
 - repo: alpine_3_25
@@ -479,6 +351,39 @@
 - repo: chimera
   subrepo: user
   srcname: lsd
+  binname: lsd
+  visiblename: lsd
+  version: 1.2.0
+  origversion: 1.2.0-r0
+  status: newest
+  summary: Alternative to ls command
+  licenses:
+    - Apache-2.0
+- repo: chimera
+  subrepo: user
+  srcname: lsd
+  binname: lsd-bashcomp
+  visiblename: lsd-bashcomp
+  version: 1.2.0
+  origversion: 1.2.0-r0
+  status: newest
+  summary: Alternative to ls command (bash completions)
+  licenses:
+    - Apache-2.0
+- repo: chimera
+  subrepo: user
+  srcname: lsd
+  binname: lsd-fishcomp
+  visiblename: lsd-fishcomp
+  version: 1.2.0
+  origversion: 1.2.0-r0
+  status: newest
+  summary: Alternative to ls command (fish completions)
+  licenses:
+    - Apache-2.0
+- repo: chimera
+  subrepo: user
+  srcname: lsd
   binname: lsd-zshcomp
   visiblename: lsd-zshcomp
   version: 1.2.0
@@ -526,6 +431,22 @@
   version: 1.1.5
   origversion: 1.1.5-5
   status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - alexander.kjall@gmail.com
+    - heinrich5991@gmail.com
+    - jameshendry05@gmail.com
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: rust-lsd
+  binnames:
+    - lsd
+  visiblename: rust-lsd
+  version: 1.2.0
+  origversion: 1.2.0-6
+  status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
     - alexander.kjall@gmail.com
@@ -644,22 +565,6 @@
   categories:
     - Unspecified
 - repo: fedora_40
-  subrepo: release
-  srcname: rust-lsd
-  binnames:
-    - lsd
-    - rust-lsd-debuginfo
-    - rust-lsd-debugsource
-  visiblename: rust-lsd
-  version: 1.0.0
-  origversion: 1.0.0-3.fc40
-  status: legacy
-  summary: Ls command with a lot of pretty colors and some other stuff
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_40
   subrepo: updates
   srcname: rust-lsd
   binnames:
@@ -670,6 +575,22 @@
   version: 1.1.5
   origversion: 1.1.5-3.fc40
   status: outdated
+  summary: Ls command with a lot of pretty colors and some other stuff
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+- repo: fedora_40
+  subrepo: release
+  srcname: rust-lsd
+  binnames:
+    - lsd
+    - rust-lsd-debuginfo
+    - rust-lsd-debugsource
+  visiblename: rust-lsd
+  version: 1.0.0
+  origversion: 1.0.0-3.fc40
+  status: legacy
   summary: Ls command with a lot of pretty colors and some other stuff
   licenses:
     - Apache-2.0
@@ -740,22 +661,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: updates
-  srcname: rust-lsd
-  binnames:
-    - lsd
-    - rust-lsd-debuginfo
-    - rust-lsd-debugsource
-  visiblename: rust-lsd
-  version: 1.2.0
-  origversion: 1.2.0-8.fc43
-  status: newest
-  summary: Ls command with a lot of pretty colors and some other stuff
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: release
   srcname: rust-lsd
   binnames:
@@ -771,7 +676,7 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: fedora_44
+- repo: fedora_43
   subrepo: updates
   srcname: rust-lsd
   binnames:
@@ -780,7 +685,7 @@
     - rust-lsd-debugsource
   visiblename: rust-lsd
   version: 1.2.0
-  origversion: 1.2.0-8.fc44
+  origversion: 1.2.0-8.fc43
   status: newest
   summary: Ls command with a lot of pretty colors and some other stuff
   licenses:
@@ -797,6 +702,22 @@
   visiblename: rust-lsd
   version: 1.2.0
   origversion: 1.2.0-4.fc44
+  status: newest
+  summary: Ls command with a lot of pretty colors and some other stuff
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: updates
+  srcname: rust-lsd
+  binnames:
+    - lsd
+    - rust-lsd-debuginfo
+    - rust-lsd-debugsource
+  visiblename: rust-lsd
+  version: 1.2.0
+  origversion: 1.2.0-8.fc44
   status: newest
   summary: Ls command with a lot of pretty colors and some other stuff
   licenses:
@@ -840,13 +761,100 @@
   binname: lsd
   visiblename: sysutils/lsd
   version: 1.2.0
-  origversion: 1.2.0_9
+  origversion: 1.2.0_10
   status: newest
   summary: Pretty ls alternative with support for icons
   maintainers:
     - zihado@gmail.com
   categories:
     - sysutils
+- repo: gentoo
+  srcname: sys-apps/lsd
+  visiblename: sys-apps/lsd
+  version: 1.2.0
+  origversion: null
+  status: newest
+  summary: An ls command with a lot of pretty colors and some other stuff
+  maintainers:
+    - mgorny@gentoo.org
+  licenses:
+    - Apache-2.0
+    - MIT
+    - MPL-2.0
+    - Unicode-3.0
+    - Unicode-DFS-2016
+  categories:
+    - sys-apps
+- repo: gnuguix
+  srcname: lsd
+  binname: lsd
+  visiblename: lsd
+  version: 1.2.0
+  origversion: null
+  status: newest
+  summary: Mostly ls compatible command with pretty colors
+- repo: homebrew
+  srcname: lsd
+  visiblename: lsd
+  version: 1.2.0
+  origversion: null
+  status: newest
+  summary: Clone of ls with colorful output, file type icons, and more
+- repo: homebrew
+  srcname: lsd
+  visiblename: lsd
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Clone of ls with colorful output, file type icons, and more
+- repo: kali_rolling
+  subrepo: main
+  srcname: rust-lsd
+  binnames:
+    - lsd
+  visiblename: rust-lsd
+  version: 1.2.0
+  origversion: 1.2.0-6
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - alexander.kjall@gmail.com
+    - heinrich5991@gmail.com
+    - jameshendry05@gmail.com
+  categories:
+    - misc
+- repo: liguros_stable
+  srcname: sys-apps/lsd
+  visiblename: sys-apps/lsd
+  version: 1.1.3
+  origversion: 1.1.3-r1
+  status: outdated
+  summary: An ls command with a lot of pretty colors and some other stuff.
+  maintainers:
+    - mgorny@gentoo.org
+  licenses:
+    - Apache-2.0
+    - MIT
+    - MPL-2.0
+    - Unicode-DFS-2016
+  categories:
+    - sys-apps
+- repo: liguros_stable
+  srcname: sys-apps/lsd
+  visiblename: sys-apps/lsd
+  version: 1.1.3
+  origversion: 1.1.3-r2
+  status: outdated
+  summary: An ls command with a lot of pretty colors and some other stuff.
+  maintainers:
+    - mgorny@gentoo.org
+  licenses:
+    - Apache-2.0
+    - MIT
+    - MPL-2.0
+    - Unicode-3.0
+  categories:
+    - sys-apps
 - repo: openmandriva_6_0
   subrepo: main/release
   srcname: rust-lsd
@@ -883,7 +891,7 @@
     - ASL 2.0
   categories:
     - Unspecified
-- repo: gentoo
+- repo: liguros_develop
   srcname: sys-apps/lsd
   visiblename: sys-apps/lsd
   version: 1.2.0
@@ -1146,7 +1154,7 @@
     - lsd-debugsource
   visiblename: lsd
   version: 1.2.0
-  origversion: 1.2.0-1.6
+  origversion: 1.2.0-1.7
   status: newest
   summary: Ls command with a lot of pretty colors and some other stuff
   licenses:
@@ -1447,6 +1455,18 @@
     - jameshendry05@gmail.com
   categories:
     - universe/misc
+- repo: vaur
+  srcname: lsd-git
+  binname: lsd-git
+  visiblename: lsd-git
+  version: 1.1.5.1081.gc1e7a59
+  origversion: 1.1.5.1081.gc1e7a59-1
+  status: rolling
+  summary: The next gen ls command
+  maintainers:
+    - wcasanova@aur
+  licenses:
+    - MIT
 - repo: void_x86_64
   subrepo: x86_64
   srcname: lsd
@@ -1470,20 +1490,3 @@
   summary: Modern ls with a lot of pretty colors and awesome icons
   maintainers:
     - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q107028648
-  visiblename: LSD
-  version: 1.2.0
-  origversion: null
-  status: newest
-  summary: command to list files
-  licenses:
-    - Apache License 2.0
-- repo: gnuguix
-  srcname: lsd
-  binname: lsd
-  visiblename: lsd
-  version: 1.2.0
-  origversion: null
-  status: newest
-  summary: Mostly ls compatible command with pretty colors
