@@ -37,22 +37,22 @@ Total: **14,194** lines of code across **65** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 16,416 · **Forks**: 564 · **Open issues**: 650 · **Contributors**: 198
+- **Stars**: 16,419 · **Forks**: 564 · **Open issues**: 650 · **Contributors**: 198
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 456 · **Open PRs**: 43 · **Closed issues**: 506 · **Open issues**: 144 · **Commits**: 1146
+- **Releases**: 31 · **Merged PRs**: 456 · **Open PRs**: 45 · **Closed issues**: 506 · **Open issues**: 144 · **Commits**: 1146
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 10 | 10 | 0 | 1 | 27 |
-| last60d | 2026-10-26 | 0 | 12 | 10 | 0 | 1 | 27 |
-| 90d | 2026-09-26 | 0 | 14 | 13 | 0 | 2 | 27 |
-| last180d | 2026-06-28 | 0 | 23 | 19 | 1 | 4 | 30 |
-| 360d | 2025-12-30 | 0 | 36 | 27 | 5 | 9 | 40 |
-| last720d | 2025-01-04 | 1 | 59 | 30 | 17 | 26 | 64 |
+| 30d | 2026-11-26 | 0 | 10 | 12 | 0 | 1 | 27 |
+| last60d | 2026-10-27 | 0 | 12 | 12 | 0 | 1 | 27 |
+| 90d | 2026-09-27 | 0 | 14 | 15 | 0 | 2 | 27 |
+| last180d | 2026-06-29 | 0 | 23 | 21 | 1 | 4 | 30 |
+| 360d | 2025-12-31 | 0 | 36 | 29 | 5 | 9 | 40 |
+| last720d | 2025-01-05 | 1 | 59 | 32 | 17 | 26 | 64 |
 
 ## Release assets
 
@@ -84,25 +84,6 @@ Total: **14,194** lines of code across **65** files in the top 5 languages.
 | [lsd_1.2.0_i686.deb](https://github.com/lsd-rs/lsd/releases/download/v1.2.0/lsd_1.2.0_i686.deb) | 1.3 MiB | `other` |
 | [lsd_1.2.0_i686_xz.deb](https://github.com/lsd-rs/lsd/releases/download/v1.2.0/lsd_1.2.0_i686_xz.deb) | 1.2 MiB | `other` |
 
-## Distribution status
-
-Reported by **112** distros on [repology.org](https://repology.org/project/lsd). **66** are ✅ on the latest upstream release, **39** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.2.0` | ✅ latest |
-| Debian 14 | `1.2.0` | ✅ latest |
-| Debian 13 | `1.1.5` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.2.0` | ✅ latest |
-| Ubuntu 24.04 LTS | `1.0.0` | ⚠️ outdated |
-| Arch | `1.2.0` | ✅ latest |
-| Homebrew | `1.2.0` | ✅ latest |
-| Fedora rawhide | `1.2.0` | ✅ latest |
-| Nix unstable | `1.2.0` | ✅ latest |
-| Void | `1.2.0` | ✅ latest |
-| Alpine edge | `1.2.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.2.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for lsd lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lsd` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -112,4 +93,4 @@ Install metadata for lsd lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:29:25Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:55:42Z._
